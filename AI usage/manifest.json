@@ -1,0 +1,32 @@
+{
+  "tool": "Google ",
+  "model": "Gemini ",
+  "sessionId": "17a9eebb-ccce-47c1-b580-4a103620fcc0",
+  "subagentSessionIds": [
+    "5a9dad07-0fcc-4645-a9c3-1ef5052f2710"
+  ],
+  "sessionTitle": "EventHub — Event Ticket Booking System",
+  "project": "EventHub — Event Ticket Booking System (Pure Node.js + MongoDB + React)",
+  "exportedAt": "2026-12-13",
+  "source": " local conversation log store (.system_generated/logs/transcript.jsonl)",
+  "format": "JSONL",
+  "contentUnedited": false,
+  "selectionPolicy": "Curated top 200 key steps in chronological order: all user prompts, assistant responses, checkpoint, code edits/creations, subagent invocations, and highest-priority test/build/git/database commands",
+  "credentialRedactions": [
+    "JWT signing secret",
+    "seeded admin password",
+    "seeded demo account passwords"
+  ],
+  "files": [
+    {
+      "path": "aiagent-session-01-transcript.jsonl",
+      "records": 200,
+      "description": "Curated compact step transcript (top 200 important records: user inputs, planner responses, code edits, key build/test/git commands, checkpoint)"
+    },
+    {
+      "path": "aiagent-subagent-01-transcript.jsonl",
+      "records": 6,
+      "description": "Browser verification subagent transcript (session 5a9dad07-0fcc-4645-a9c3-1ef5052f2710)"
+    }
+  ]
+}
